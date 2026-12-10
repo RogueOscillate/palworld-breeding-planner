@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rogueoscillate.github.io/palworld-breeding-planner/sitemap.xml
